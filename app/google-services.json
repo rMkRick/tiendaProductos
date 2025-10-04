@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "413629190677",
+    "project_id": "tiendaproductos-2235a",
+    "storage_bucket": "tiendaproductos-2235a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:413629190677:android:e4b1bd20826dc04c72741c",
+        "android_client_info": {
+          "package_name": "com.example.tiendaproductos"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAIUX7TLZPLrkU6CG6s-tSQ15GQD2YnSZs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

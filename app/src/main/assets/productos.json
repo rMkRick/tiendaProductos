@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "nombre": "Producto 1",
+    "unidad": "unidad",
+    "stock": 101,
+    "precio_compra": 3.0,
+    "precio_venta": 4.0,
+    "minStock": 6
+  },
+  {
+    "id": 2,
+    "nombre": "Producto 2",
+    "unidad": "unidad",
+    "stock": 102,
+    "precio_compra": 4.0,
+    "precio_venta": 5.0,
+    "minStock": 7
+  }
+]

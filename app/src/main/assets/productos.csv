@@ -1,0 +1,312 @@
+b,nombre,precio_compra,precio_venta,stock ,descripcion_corta,unidad_medida,stock_minimo,categoria ,url
+1,GLORIA LECHE pequeña 170GRX48U,1.985,2.2,100,Leche GLORIA GRANDE,Unidad,6,Desayuno,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547081/1_ovoi2g.jpg
+2,GLORIA LECHE grande. ENTERA 390GR BANDEJX24U,3.6842,4.2,100,Leche GLORIA PEQUEÑA,Unidad,6,Desayuno,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547081/2_iwpwl0.jpg
+3,PURA VIDA pequeña MEZCLA LATA 155 GR CJAX,1.33,1.5,100,PURA VIDA GRANDE,Unidad,6,Desayuno,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547335/204_fyiabm.jpg
+4,LECHE BONLE CREMOSA MEZ.LAC. 390GR BDJX24U,3.1533,3.5,100,LECHE BONLE GRANDE,Unidad,6,Desayuno,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547081/3_wuu2qh.jpg
+5,GLORIA YOGURT PEQUEÑO.PAR.DESC.FRESA X180GX24U,1.705,2,100,YOGURT PEQUEÑO,Unidad,6,Desayuno,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547082/5_iizb7c.jpg
+6,GLORIA YOGURT MEDIANO.PAR.DESC.FRESX6U X,3.52,5,100,YOGURT MEDIANO,Unidad,6,Desayuno,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547082/6_pemust.jpg
+7,GLORIA YOGURT GRANDE.PAR.DESC.FRESX6U X1KG,5.85,7,100,YOGURT LITRO ,Unidad,6,Desayuno,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755778940/205_bde2b6.jpg
+8,PURA VIDA BATIDITO FRESA B.LAC BOGX24,0.5083,0.8,100,BATIDITO YOGURT,Unidad,6,Desayuno,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547082/8_efhhdn.jpg
+9,GLORIA GRATED DE ATUN AV/SAL X140GX48L,3.4025,4.5,100,GRATED ATUN GLORIA 140 GR,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755778940/206_ezdy0q.jpg
+10,GLORIA YOGURT BATIMIX,3.01,3.5,100,GLORIA YOGURT BATIMIX,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755778852/10_x1dkfw.jpg
+11,ARUBA REFRESCO ,0.8333,1,100,ARUBA REFRESCO ,Unidad,6,Gaseosas&Refrescos,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755778940/207_kaddyl.jpg
+12,GLORIA BEBIDA EN CAJA DURAZNO 1.5 LITROS,5.01,7,100,GLORIA BEBIDA CAJA 1.5 L,Unidad,6,Gaseosas&Refrescos,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547083/12_bqugjy.jpg
+13,CHICOLAC 180ML CAJA,1.29,1.5,100,CHICOLAC CAJA 180ML,Unidad,6,Gaseosas&Refrescos,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547083/13_rwfoyr.jpg
+14,AGUA PURA VIDA ,0.8,1,100,AGUA PURA VIDA ,Unidad,6,Gaseosas&Refrescos,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547082/14_a3v2vy.jpg
+15,GLORIA MERMELADA 90 GR X12,1.5416,2,100,GLORIA MERMELADA 90 gr,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547082/15_vtznou.jpg
+16,CHICHA MORADA 3 LITROS,6.025,9.5,100,CHICHA MORADA 3 L,Unidad,6,Gaseosas&Refrescos,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547082/16_ohjgeh.jpg
+17,GLORIA FRUGO CAJA 145 ML TRIANGULOS,0.446,1,100,FRUGO 145 ML,Unidad,6,Gaseosas&Refrescos,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547083/17_k8lp8p.jpg
+18,GLORIA FRUGO CAJA 200 ML CAJA,1.01,1.5,100,FRUGO CAJA 200ML,Unidad,6,Gaseosas&Refrescos,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547083/18_k2svi1.jpg
+19,AGUA LOA 625 ML SABORIZADA,0.658,1.5,100,AGUA LOA 625 ML SABORIZADA,Unidad,6,Gaseosas&Refrescos,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755779085/208_q36qzu.jpg
+20,GASEOSA 2L ORO,4.6,6,100,GASEOSA 2L ORO,Unidad,6,Gaseosas&Refrescos,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547083/21_yapp6j.jpg
+21,GASEOSA 2L KR,3.891666667,6,100,GASEOSA 2L KR,Unidad,6,Gaseosas&Refrescos,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755779085/209_d8swbt.jpg
+22,GASEOSA 1L KR,1.0425,3,100,GASEOSA 1L KR,Unidad,6,Gaseosas&Refrescos,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755779085/210_i1ivdf.jpg
+23,GASEOSA 3L KR,5.539166667,8,100,GASEOSA 3L KR,Unidad,6,Gaseosas&Refrescos,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547084/23_m3yppo.jpg
+24,AGUA CIELO 1000 ML SG,1.67,2.5,100,AGUA  1000 ML CIELO,Unidad,6,Gaseosas&Refrescos,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547083/24_tz7wyk.jpg
+25,AGUA 2.5 L CIELO,2.68,4,100,AGUA 2.5 L CIELO ,Unidad,6,Gaseosas&Refrescos,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547084/25_mve3lh.jpg
+26,AGUA LOA 3L ,2.58,4,100,AGUA LOA 3L ,Unidad,6,Gaseosas&Refrescos,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547084/26_mua0le.jpg
+27,AGUA LOA 625 ML ,0.785,1,100,AGUA LOA 625 ML ,Unidad,6,Gaseosas&Refrescos,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547084/27_fmvvyv.jpg
+28,KRIS FRUGO 350 ML,0.692333333,1,100,KRIS FRUGO 350 ML,Unidad,6,Gaseosas&Refrescos,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547085/28_wwd9ko.png
+29,TALLARIN NICOLINI 500 GR,2.4,3,100,TALLARIN NICOLINI 500 GR,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547100/29_wm1vb6.png
+30,FIDEO DON MAXIMO 250 GR,1.2,1.5,100,FIDEO DON MAXIMO 250 GR,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547102/30_toezuh.jpg
+31,FIDEO NICOLINI,1.0125,1.5,100,FIDEO NICOLINI,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547102/31_dkas7p.jpg
+32,SHAMPOO SEDAL CEDULAS MADRE,0.863,1,100,SHAMPOO SEDAL CEDULAS MADRE,Unidad,6,Limpieza,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547102/32_vtejwt.jpg
+33,CHAMPOO SEDAL CERAMIDAS,0.863,1,100,CHAMPOO SEDAL CERAMIDAS,Unidad,6,Limpieza,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547103/33_urgqm8.png
+34,DETERGENTE TROME ,0.732,1.5,100,DETERGENTE TROME ,Unidad,6,Limpieza,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547103/34_osighg.jpg
+35,GALLETA  CHOCOBUM,0.65,1,100,GALLETA  CHOCOBUM,Unidad,6,Golosinas,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547107/35_z3cqt9.jpg
+36,GALLETA  GLACITAS 32GR ,0.631666667,1,100,GALLETA  GLACITAS,Unidad,6,Golosinas,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547108/43_gdnvp3.jpg
+37,DETERGENTE BOLIVAR 330 GR X15,4.49,6,100,DETERGENTE BOLIVAR 330 GR,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547108/37_tp7nii.jpg
+38,DETERGENTE BOLIVAR 140 GR X15,1.95,3,100,DETERGENTE BOLIVAR 140 GR ,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547111/38_f2rdx7.jpg
+39,DETERGENTE BOLIVAR 730 GR X15,7.65,10,100,DETERGENTE BOLIVAR 730 GR,Unidad,6,Limpieza,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547108/40_yovvzm.png
+40,DETERGENTE BOLIVAR 430 GR ,5.31,7.5,100,DETERGENTE BOLIVAR 430 GR ,Unidad,6,Limpieza,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547099/29_jhwhlr.jpg
+41,CHIZITOS,0.75,1,100,CHIZITOS,Unidad,6,Golosinas,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755779411/211_dqs5ck.jpg
+42,MANTY MANTEQUILLA 90 GR POTTE,2.074,2.5,100,MANTY  90 GR POTTE,Unidad,6,Desayuno,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547108/42_ujfyr2.jpg
+43,MANTEQUILLA SELLO DE ORO 45 GR PEQUEÑO,1.1,1.5,100,SELLO DE ORO 45 GR PEQUEÑO,Unidad,6,Desayuno,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547108/43_gdnvp3.jpg
+44,DETERGENTE OPAL 140GR ,1.54,2.5,100,DETERGENTE OPAL 140GR ,Unidad,6,Limpieza,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547108/44_dhy8vf.jpg
+45,DETERGENTE OPAL 320 GR ,3.5,5,100,DETERGENTE OPAL 320 GR ,Unidad,6,Limpieza,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547108/45_ltypcm.jpg
+46,DETERGENTE OPAL 430 GR ,4.33,6,100,DETERGENTE OPAL 430 GR ,Unidad,6,Limpieza,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547109/46_cactn2.jpg
+47,DETERGENTE OPAL 730 GR ,6.75,9,100,DETERGENTE OPAL 730 GR ,Unidad,6,Limpieza,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547115/47_ll8xfw.jpg
+48,LEJIA SAPOLIO 790 GR  X 15,1.51,3.5,100,LEJIA SAPOLIO 790 GR  X 15,Unidad,6,Limpieza,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547115/48_lurlas.jpg
+49,ACEITE PRIMOR 900 GR,8.87,10,100,ACEITE PRIMOR 900 GR,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547116/49_nasdfk.jpg
+50,CREMA TARI 85 GR ,2.772,4.5,100,CREMA TARI 85 GR ,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547116/50_zvkymr.jpg
+51,DETERGENTE MARSELLA  140 GR,1.28,2.5,100,DETERGENTE MARSELLA  140 GR,Unidad,6,Limpieza,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547116/51_v9bezs.jpg
+52,DETERGENTE MARSELLA  320 GR,3.02,5,100,DETERGENTE MARSELLA  320 GR,Unidad,6,Limpieza,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547116/52_fc7ly5.jpg
+53,DETERGENTE MARSELLA  430 GR,3.68,6,100,DETERGENTE MARSELLA  430 GR,Unidad,6,Limpieza,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547116/53_slantz.jpg
+54,MAZAMORRA UMSHA 150 GR,1.74,3,100,MAZAMORRA UMSHA 150 GR,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547117/54_una43i.jpg
+55,ACEITE MIRASOL 900 GR,6.44,8,100,ACEITE MIRASOL 900 GR,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547116/55_brbohf.jpg
+56,GALLETA SODA V ,0.47,1,100,GALLETA SODA V ,Unidad,6,Golosinas,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547116/56_d6b8jg.jpg
+57,MAYONESA ALACENA 95GR,2.871666667,4.5,100,MAYONESA ALACENA,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547117/57_iwdgky.jpg
+58,ACEITE CIL 900 ML,7.01,10,100,ACEITE CIL 900 ML,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547117/60_suirgf.jpg
+59,LAVAVAJIA SAPOLIO 800GR ,4.9,6.5,100,LAVAVAJIA SAPOLIO 800GR ,Unidad,6,Limpieza,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547117/59_bdanjk.jpg
+60,ACEITE CIL 500 ML,4.21,6.5,100,ACEITE CIL 500 ML,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547117/58_dskhqi.jpg
+61,CEREAL ANGEL 120 GR ,2.6,3.5,100,CEREAL ANGEL 120 GR ,Unidad,6,Cereales,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547122/61_druqd0.jpg
+62,CHICLE HUEVITOS,0.039,0.1,100,CHICLE HUEVITOS,Unidad,10,Golosinas,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755779416/212_r7jdlj.jpg
+63,LEGUMBRE LENTEJAS ,6,8,100,LEGUMBRE LENTEJAS ,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547128/63_i7qbj5.jpg
+64,CREMA DE HABAS ,0.833333333,1.2,100,CREMA DE HABAS ,Unidad,6,Desayuno,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547128/64_mlyxu5.jpg
+65,CANCHITA PORP CORN,5,7,100,poccor canchita,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547129/65_nvcyxj.jpg
+66,CAFE NESCAFE 18 GR,1.256666667,1.5,100,CAFE NESCAFE 18 gr,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547129/66_xxk2vn.jpg
+67,CAFE KIRMA 16 GR,1.145,1.3,100,CAFÉ KIRMA 16 gr,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547134/67_afq9hs.jpg
+68,MAGGI SABOR GALLINA 18.8 GR   *26,0.65,0.8,100,MAGGI GALLINA 9.4 GR,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547134/68_c3zoqh.jpg
+69,CHOCOLATE SUBLIME  26 GR ,1.645,2,100,SUBLIME  26 GR ,Unidad,6,Golosinas,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547135/69_tprpwm.jpg
+70,GALLETA MOROCHAS 30 GR ,1.011666667,1.2,100,GALLETA MOROCHAS 30 GR ,Unidad,6,Golosinas,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547135/70_dlewop.jpg
+71,CHOCOLATE SUBLIME STICK LARGO 14 GR,0.79,1.5,100,SUBLIME STICK LARGO 14 GR,Unidad,6,Golosinas,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547135/71_sqylad.jpg
+72,WAFFER MABELL PEQUEÑO,1.3,1.5,100,WAFFER MABELL PEQUEÑO,Unidad,6,Golosinas,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547135/72_mu7rns.jpg
+73,WAFFER MABELL GRANDE,1.67,2.5,100,WAFFER MABELL GRANDE,Unidad,6,Golosinas,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547135/73_vlzob2.png
+74,CHUPETE GLOBO POP ,0.2917,0.5,100,CHUPETE GLOBO POP ,Unidad,6,Golosinas,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755779409/213_sjmg78.jpg
+75,TE,0.045,0.1,100,TE ,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755779410/214_qmos9b.jpg
+76,MAIZ ,2,3,100,MAIZ CHANCADO,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755779410/215_jfpdwy.jpg
+77,MANDIOCA,7,8,100,MANDIOCA,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755779410/216_x6zgtb.jpg
+78,CHOCOLATE SOL DEL CUSCO ,2.25,2.5,100,CHOC SOL DEL CUSCO ,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547135/78_ohy5oy.jpg
+79,SAL DE ANDREWS AZUL ,1.199666667,1.5,100,SAL DE ANDREWS AZUL ,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547143/79_jlupuq.jpg
+80,TOALLA NOSOTRAS AGRANEL UNIDAD,0.425,0.6,100,NOSOTRAS AGRANEL UNID,Unidad,6,Cuidado Personal,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547143/80_yn61m5.jpg
+81,TOALLA KOTEX NORMAL AGRANEL UNIDAD,0.3,0.5,100,KOTEX NORMAL AGRANEL UNID,Unidad,6,Cuidado Personal,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547143/81_qrvxfl.jpg
+82,TOALLA NOSOTRAS PACKETE DE 6 24,4,6,100,NOSOTRAS PACKETE DE 6 24,Unidad,6,Cuidado Personal,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547143/82_rnbwaz.jpg
+83,TOALLA KOTEX PACKETE DE 6 22.5,3.75,5.5,100,KOTEX PACKETE DE 6 22.5,Unidad,6,Cuidado Personal,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547143/83_wf0jon.jpg
+84,GUILLET PRESTOBARBA 3 HOJAS  21,3.17,4,100,PRESTOBARBA 3 HOJAS  21,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547143/84_lsvbvg.jpg
+85,AJINOMEN ,1.542,2,100,AJINOMEN ,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547143/85_rnbekm.jpg
+86,PAPEL SUAVE ,0.925,1,100,PAPEL SUAVE ,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547143/86_id4o4s.jpg
+87,PAPEL ELITE ,1.025,1.2,100,PAPEL ELITE ,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547144/87_dpwdef.jpg
+88,AYUDIN PEQUEÑO ,,2.5,100,AYUDIN PEQUEÑO ,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755779679/217_one7q4.jpg
+89,RAFIA ,,1,100,RAFIA ,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755779787/218_ntav6i.jpg
+90,PAÑAL BABYSEC XXG ,0.63,1,100,PAÑAL BABYSEC XXG ,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547144/90_pueapk.jpg
+91,PAÑAL BABYSEC XG ,0.63,1,100,PAÑAL BABYSEC XG ,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547152/91_ec1a0f.jpg
+92,PAÑAL BABYSEC G ,0.63,1,100,PAÑAL BABYSEC G ,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547153/92_s1ac1o.jpg
+93,DETERGENTE PATITO,,1.5,100,DETERGENTE PATITO,Unidad,6,Limpieza,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547153/93_v1xl2f.jpg
+94,SEMOLA,1.49,2,100,SEMOLA,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547153/94_v24ze6.jpg
+95,LEJIA 335 GR PEQUEÑO AZUL,,1.3,100,LEJIA 345 GR PEQUEÑO ,Unidad,6,Limpieza,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547153/95_rct4jf.jpg
+96,PILA A GRANDE PANASONIC,3.64,5,100,PILA A GRANDE ,Unidad,6,Hogar,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547153/96_j4tl2a.jpg
+97,PILA AA  DOBLE A PANASONIC,1.33,2,100,PILA AA  DOBLE A ,Unidad,6,Hogar,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547153/97_fsmbmy.jpg
+98,PILA AAA  TRIPLE A  PANASONIC,1.44,2,100,PILA AAA  TRIPLE A  ,Unidad,6,Hogar,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547153/98_vprhcj.jpg
+99,DESODORANTE SPEED STICK,,1.5,100,DESODORANTE SPEED STICK,Unidad,6,Cuidado Personal,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547154/99_i3iegr.jpg
+100,DESODORANTE REXONA MUJER,,2,100,DESODORANTE REXONA MUJER,Unidad,6,Cuidado Personal,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547153/100_xgvzfz.jpg
+101,CORTAUÑA,,1.5,100,CORTAUÑA,Unidad,6,Cuidado Personal,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547154/101_cpzkyx.jpg
+102,DENTO 80 GR TRIPLE ACCION ,2.75,3.5,100,DENTO 80 GR TRIPLE ACCION ,Unidad,6,Cuidado Personal,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547155/102_njgntf.jpg
+103,JABONSILLO NEKO ,2.83,3.5,100,JABONSILLO NEKO ,Unidad,6,Cuidado Personal,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547174/103_vkjwqa.jpg
+104,HENO DE PRAVIA JABONSILLO,5,6,100,HENO DE PRAVIA JABONSILLO,Unidad,6,Cuidado Personal,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547175/104_qf7fij.jpg
+105,HOJA BOND,,0.1,100,HOJA BOND,Unidad,6,Libreria,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547175/105_vn5sqj.jpg
+106,HOJA CUADRICULADA,,0.2,100,HOJA CUADRICULADA,Unidad,6,Libreria,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547175/106_cezcgq.png
+107,BETUN GRANDE,,3.5,100,BETUN GRANDE,Unidad,6,Limpieza,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547175/107_gkw3k1.jpg
+108,ESCOBILLA ZAPATO,,2.5,100,ESCOBILLA ZAPATO,Unidad,6,Limpieza,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547175/108_vsnfie.jpg
+109,VELA GRANDE ,0.833333333,1,100,VELA GRANDE ,Unidad,6,Hogar,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547176/109_mdvb6c.jpg
+110,VELA PEQUEÑA,0.4,0.8,100,VELA PEQUEÑA,Unidad,6,Hogar,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547176/110_chl3db.jpg
+111,ESCOBILLA ROPA,,2.5,100,ESCOBILLA ROPA,Unidad,6,Limpieza,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547188/111_noosjv.jpg
+112,FOCO,,5,100,FOCO,Unidad,6,Hogar,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547189/112_g0esmm.jpg
+113,TOMACORRIENTE,,3.5,100,TOMACORRIENTE,Unidad,6,Hogar,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547188/113_qvb1mw.jpg
+114,CURITAS,,0.1,100,CURITAS,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547189/114_dkxgta.jpg
+115,FOSFORO INTI,0.224,0.3,100,FOSFORO INTI,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547189/115_rcrezi.jpg
+116,FOSFORO CANDELA,,0.2,100,FOSFORO CANDELA,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547189/116_uvlyyd.jpg
+117,SAL DE ANDREWS VERDE,,1,100,SAL DE ANDREWS VERDE,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547189/117_jsxem7.jpg
+118,PLANTILLAS,,2.5,100,PLANTILLAS,Unidad,6,Cuidado Personal,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547190/118_nggsqt.jpg
+119,LIMPIATODO SAPOLIO POETT,,2.5,100,LIMPIATODO,Unidad,6,Limpieza,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547190/119_wjfvzz.jpg
+120,PILLI MINI ,,0.5,100,PILLI MINI ,Unidad,6,Cuidado Personal,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547191/120_owbm2t.jpg
+121,COLET GRANDE,,1,100,COLET GRANDE,Unidad,6,Cuidado Personal,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547204/122_x6de9u.jpg
+122,COLET PEQUEÑO,,0.25,100,COLET PEQUEÑO,Unidad,6,Cuidado Personal,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755785465/312_wefbx1.jpg
+123,PONDS,,1.15,100,PONDS,Unidad,6,Cuidado Personal,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547211/123_abqtmx.jpg
+124,CREMA DE LECHUGA ,,1,100,CREMA DE LECHUGA ,Unidad,6,Cuidado Personal,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547211/124_t4kbvr.jpg
+125,GANCHOS NEGROS,,1.5,100,GANCHOS NEGROS,Unidad,6,Cuidado Personal,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547213/125_vqs6ip.jpg
+126,CINTA EMBALAJE GRANDE,,3,100,CINTA EMBALAJE GRANDE,Unidad,6,Libreria,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547213/126_ts0uvw.jpg
+127,CINTA EMBALAJE PEQUEÑO,,2,100,CINTA EMBALAJE PEQUEÑO,Unidad,6,Libreria,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547217/127_l29yyp.jpg
+128,CINTA MASKIN ,,2.5,100,CINTA MASKIN ,Unidad,6,Libreria,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547218/128_oi2kks.jpg
+129,GOMA DAVID GRANDE,,2,100,GOMA DAVID GRANDE,Unidad,6,Libreria,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547218/129_xarwlw.jpg
+130,GOMA DAVID PEQUEÑO,,1,100,GOMA DAVID PEQUEÑO,Unidad,6,Libreria,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547218/130_gweixy.jpg
+131,PAPELOTE,,1,100,PAPELOTE,Unidad,6,Libreria,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547218/131_jb0j6a.png
+132,CARTULINA,,1,100,CARTULINA,Unidad,6,Libreria,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547218/132_gearva.jpg
+133,ESPONJA ALAMBRADA,,1,100,ESPONJA ALAMBRADA,Unidad,6,Limpieza,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547308/177_kiqeoq.jpg
+134,SERPENTINA,,1.5,100,SERPENTINA,Unidad,6,Libreria,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547218/134_c9oasu.jpg
+135,TIJERA,5,5.5,100,TIJERA,Unidad,6,Libreria,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547220/136_g3gwao.jpg
+136,LAPIZ,,1,100,LAPIZ,Unidad,6,Libreria,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755779947/219_wubk1s.jpg
+137,LAPICERO,,1,100,LAPICERO,Unidad,6,Libreria,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547219/137_mj1vbp.jpg
+138,BORRADOR,,1,100,BORRADOR,Unidad,6,Libreria,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547230/138_mflvl5.jpg
+139,FOLDER,,1,100,FOLDER,Unidad,6,Libreria,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547232/139_lwhgwy.jpg
+140,LIGAS PEQUEÑAS A COLOR,,1,100,LIGAS PEQUEÑAS A COLOR,Unidad,6,Libreria,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547233/140_yofr1f.jpg
+141,PAPEL REGALO,,1,100,PAPEL REGALO,Unidad,6,Libreria,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547233/141_qrdjpf.jpg
+142,MANA,,1,100,MANA,Unidad,6,Cereales,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547233/142_qp5a70.jpg
+143,PIQUEO SNACK 55 GR ,1.5,2,100,PIQUEO SNACK 55 GR ,Unidad,6,Golosinas,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547233/143_m2jbt1.jpg
+144,DORITOS FLAMIN HOT 43 GR,1.83,2,100,DORITOS FLAMIN HOT 43 GR,Unidad,6,Golosinas,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755779989/202_ey9yrd.jpg
+145,LENTEJAS BOLSA 16 GR,,1,100,LENTEJAS BOLSA 16 GR,Unidad,6,Golosinas,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547234/145_vxaerf.jpg
+146,LENTEJAS CAJA 30 GR,,2,100,LENTEJAS CAJA 30 GR,Unidad,6,Golosinas,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547234/146_rpb2xq.jpg
+147,TRIANGULO,,2.5,100,TRIANGULO,Unidad,6,Golosinas,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547234/147_v1p6yb.png
+148,GALLETA CASINO,0.683333333,1,100,GALLETA CASINO,Unidad,6,Golosinas,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547234/148_km4dmj.jpg
+149,GALLETA CHOMP,0.686666667,1,100,GALLETA CHOMP,Unidad,6,Golosinas,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547234/149_wqlpkn.jpg
+150,RELLENAS,0.38,1,100,RELLENAS,Unidad,6,Golosinas,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547248/150_syaw3p.jpg
+151,GALLETA TENTACION ,0.683333333,1,100,GALLETA TENTACION ,Unidad,6,Golosinas,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547248/151_w9wxe3.jpg
+152,CHOCMAN DOBLE MANJAR 50 GR ,1.166666667,1.5,100,CHOCMAN DOBLE MANJAR 50 GR ,Unidad,6,Golosinas,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755779947/221_hu1p2d.jpg
+153,CHOCMAN PEQUEÑO 33.5 GR,0.741666667,1,100,CHOCMAN 33.5 GR,Unidad,6,Golosinas,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547249/153_fbzwvm.jpg
+154,ESCENCIA DE VAINILLA,,1.5,100,ESCENCIA DE VAINILLA,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547249/154_xzhcic.jpg
+155,VINAGRE BLANCO,,1.2,100,VINAGRE BLANCO,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547284/163_fefcwq.jpg
+156,GOMA BLANCA PARA MATE,,0.5,100,GOMA BLANCA,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547249/156_dfqzxx.jpg
+157,OREGANO MOLIDO  ,,0.5,100,OREGANO MOLIDO  ,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547249/157_tbn6ko.jpg
+158,OREGANO ENTERO  ,,0.5,100,OREGANO ENTERO  ,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547284/158_t6pap1.jpg
+159,PIMIENTA LLANA  ,,0.5,100,PIMIENTA LLANA  ,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755779947/222_fclzrt.jpg
+160,CAFE LA CHOLITA,,0.5,100,CAFE LA CHOLITA,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547284/160_znikzu.jpg
+161,COMINO GRANDE  ,,0.7,100,COMINO MOLIDO GRANDE  24GR,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547284/161_ptyasa.jpg
+162,COMINO PEQUENO  ,,0.2,100,COMINO MOLIDO,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547284/162_n3pdkq.jpg
+163,GALLETA GRANDE DUCALES,4.8,6,100,GALLETA GRANDE DUCALES,Unidad,4,Golosinas,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755780210/223_jsaujo.jpg
+164,AIRAMPO  ,,0.5,100,AIRAMPO  ,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547284/164_ampia4.jpg
+165,CANELA  ,,0.5,100,CANELA  ,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547285/165_s1cicp.jpg
+166,HIERBA PARA MATE  ,,0.5,100,Emoliente,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547285/166_jjjjmv.jpg
+167,GELATINA  ,,3.5,100,GELATINA  UMSHA,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547285/167_ws7ikm.jpg
+168,GALLETA OREO 18GR ,0.808333333,1,100,GALLETA OREO 18 GR,Unidad,4,Golosinas,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755780303/images_yg5fx7.jpg
+169,COMINO ENTERO  ,,0.5,100,COMINO ENTERO  ,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547285/169_j6mxi9.jpg
+170,MANI  ,,0.5,100,MANI  ,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547289/170_lyy2zc.jpg
+171,DOÑA GUSTA  ,,0.4,100,DOÑA GUSTA  ,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547307/171_isgtys.jpg
+172,DENTO 80 GR ANTICARIES,2.36,3.2,100,DENTO 80 GR ANTICARIES,Unidad,6,Cuidado Personal,
+173,PALILLO AJI AMARILLO MOLIDO GRANDE  ,,0.8,100,PALILLO GRANDE  ,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755780214/225_r5mnbi.jpg
+174,GASEOSA KR 350 ML ,0.408666667,,,,,,,
+175,CHAMPAN EMPERADOR,,15,100,CHAMPAN EMPERADOR,Unidad,6,Bebidas&Vinos,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547308/175_lfyqjc.png
+176,RON CARTAVIO 1 LITRO ,24.9,32,100,RON CARTAVIO 1 LITRO ,Unidad,6,Bebidas&Vinos,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755780215/226_u1cliq.jpg
+177,ALAMBRE VIRUTA DE ACERO LAVAR OLLA,,1,100,VIRUTA DE ACERO LAVAR OLLA,Unidad,6,Limpieza,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783080/237_qs4mxr.jpg
+178,LECHE CONDENSADA GLORIA 90 GR,2.4,3,100,LECHE CONDENSADA GLORIA 90 GR,Unidad,6,Reposteria,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547308/178_cjy8mg.jpg
+179,BEBIDA GENERADE 500 ML,,2.5,100,BEBIDA GENERADE 500 ML,Unidad,6,Gaseosas&Refrescos,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547308/179_yl28yx.jpg
+180,CEREAL ANGEL 20GR,0.58,1,100,CEREAL ANGEL 20GR,Unidad,6,Cereales,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547308/180_usf0g2.jpg
+181,CUATES GRANDE 42 GR,0.83,1,100,CUATES 42 GR,Unidad,6,Golosinas,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547308/181_vrevvv.jpg
+182,DORITOS 21 GR,,1,100,DORITOS 21 GR,Unidad,6,Golosinas,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547308/182_lohqg9.jpg
+183,SALSA DE TOMATE DON VITORIO 200GR ,3.02,3.5,100,SALSA DE TOMATE DON VITORIO  ,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547311/183_olq83m.jpg
+184,LAYS ARTESANAS ,,2,100,LAYS ARTESANAS ,Unidad,6,Golosinas,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547325/184_kp0ijr.jpg
+185,PORTOLA GRANDE 425GR ,,6.5,100,PORTOLA 425GR ,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547325/185_y50uqr.jpg
+186,ACEITE MIRASOL PEQUEÑO 200 ML,2,2.5,100,ACEITE MIRASOL 200 ML,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547325/186_agr1dg.jpg
+187,GUILLETE,,0.8,100,GUILLETE,Unidad,6,Cuidado Personal,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547328/187_ev5hue.jpg
+188,LIGAS COLOR CARNE,,0.15,100,LIGAS,Unidad,6,Libreria,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547334/188_mysot3.jpg
+189,CHAMPOO JOHNSON ,,1.5,100,CHAMPOO JOHNSON ,Unidad,6,Limpieza,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547335/189_qzszdl.jpg
+190,CHAMPOO SEDAL 40ML,,1.3,100,CHAMPOO SEDAL,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755780218/228_ubvnmp.jpg
+191,ARROZ GALLO NEGRO,,5,40,ARROZ,Kilo,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547335/191_lmc57i.jpg
+192,AZUCAR CASA GRANDE,,4.5,50,AZUCAR,Kilo,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547335/192_yebrbl.jpg
+193,CHOCOLATE LA CHOLITA ESTRELLA,,2,100,CHOCOLATE LA CHOLITA ESTRELLA,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783087/239_xsh5ql.jpg
+194,LECHE CONDENSADA GLORIA GRANDE,,7.5,100,LECHE CONDENSADA GLORIA GRANDE,Unidad,6,Reposteria,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783072/231_wt9xid.jpg
+195,LECHE CONDENSADA NESTLE PEQUEÑA,,3.5,100,LECHE CONDENSADA NESTLE PEQUEÑA,Unidad,6,Reposteria,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783077/232_vohli9.jpg
+196,SILLAO PEQUEÑO,1,1.2,100,SILLAO PEQUEÑO,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783076/234_cjomt3.jpg
+197,SILLAO GRANDE,1.525,2,100,SILLAO GRANDE,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783073/233_sjrrxv.jpg
+198,VINO BORGOÑA,,15,100,VINO BORGOÑA,Unidad,6,Bebidas&Vinos,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783079/235_csbtws.jpg
+199,CEPILLO COLGATE,2.91,3.5,100,CEPILLO COLGATE,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783200/236_bqbw8e.jpg
+200,VIRUTA DE ACERO INOXIDABLE DOÑA JUANITA,,1,100,VIRUTA DE ACERO INOXIDABLE ,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547308/177_kiqeoq.jpg
+201,ESPONJA CON CINTURA,,1,100,ESPONJA CON CINTURA,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783087/238_vd8pdo.jpg
+202,CHOCOLATE ESTRELLITA,,1,100,CHOCOLATE ESTRELLITA,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783072/230_hqquhc.jpg
+203,AJI PANCA SIN PICANTE PEQUEÑO,,0.2,100,AJI PANCA SIN PICANTE,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547308/174_vtdmtc.jpg
+204,AJI PANCA SIN PICANTE GRANDE,,0.8,100,AJI PANCA SIN PICANTE GRANDE,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783090/240_y7qhyz.jpg
+205,AJO MOLIDO GRANDE,,0.8,100,AJO MOLIDO GRANDE,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783097/241_mjxceq.jpg
+206,AJO MOLIDO PEQUEÑO,,0.2,100,AJO MOLIDO PEQUEÑO,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783091/242_arucxl.jpg
+207,PIMIENTA MOLIDA GRANDE,,0.8,100,PIMIENTA MOLIDA GRANDE,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783093/243_bccr5d.jpg
+208,PIMIENTA MOLIDA PEQUEÑA,,0.2,100,PIMIENTA MOLIDA PEQUEÑA,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783095/244_beyjbz.jpg
+209,HOJA DE LAUREL,,0.5,100,HOJA DE LAUREL,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783095/245_dnrf15.jpg
+210,SODA CAUSTICA ,,0.5,100,SODA CAUSTICA ,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783082/246_vokju8.jpg
+211,HARINA DE KIWICHA ,0.833333333,1.2,100,HARINA DE KIWICHA ,Unidad,6,Desayuno,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783109/247_ombkkb.jpg
+212,SIETE HARINAS ,,1.2,100,SIETE HARINAS ,Unidad,6,Desayuno,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783102/248_gtf7bj.jpg
+213,AVENA TRES OSITOS,0.876,1.2,100,AVENA TRES OSITOS,Unidad,6,Desayuno,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783105/249_dfdfpj.jpg
+214,PORTOLA PEQUEÑA 130GR,,3.5,100,PORTOLA PEQUEÑA 130GR,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783100/250_bk8eye.jpg
+215,FILETE DE ATUN GLORIA ,5.3,6.5,100,FILETE DE ATUN GLORIA ,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783100/251_kkvfrf.jpg
+216,ROYAL,,1.5,100,ROYAL,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783104/252_ra7khq.jpg
+217,ANIS ENTERO,,0.5,100,ANIS ENTERO,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783106/253_qv8yhk.jpg
+218,CANELA MOLIDA,,0.5,100,CANELA MOLIDA,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783109/254_kaxxrk.jpg
+219,PAÑAL BABYSEC M,,1,100,PAÑAL BABYSEC M,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783112/255_r2bcsk.jpg
+220,HARINA FAVORITA 180GR,0.933333333,1.5,100,HARINA FAVORITA 180GR,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783171/256_xspasp.jpg
+221,TALLARIN DON MAXIMO SPAGETTI,,3,100,TALLARIN DON MAXIMO SPAGETTI,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783188/257_wpgtvq.jpg
+222,GLOBOS EN BOLSA,1.25,1.5,100,GLOBOS EN BOLSA,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783112/258_e8vmpt.jpg
+223,HILO PEQUEÑO,,0.3,100,HILO PEQUEÑO,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783141/259_eoozfy.jpg
+224,HILO GRANDE,,1,100,HILO GRANDE,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783116/260_rtb0a6.jpg
+225,CHEESE TRIS CHIZITO ,,1,100,CHEESE TRIS CHIZITO ,,4,Golosinas,https://res.cloudinary.com/dzohy5j7r/image/upload/v1756666490/317_wzh8mh.jpg
+226,LIGAS EN POMO,,2.5,100,LIGAS EN POMO,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783123/261_pfrfq9.jpg
+227,BLOQUEADOR SOLAR EN SACHETTE,,1.5,100,BLOQUEADOR SOLAR EN SACHETTE,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783118/262_yf3dmt.jpg
+228,PEINE PEQUEÑO,,0.8,100,PEINE PEQUEÑO,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783120/263_lmgtqi.jpg
+229,PEINE CON MANGO,,1,100,PEINE,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783120/264_bry9u8.jpg
+230,CINTA AISLANTE ,,2.5,100,CINTA AISLANTE ,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783202/265_q5jkph.jpg
+231,LEJIA 335 GR PEQUEÑO ROPA COLOR,,2.7,100,LEJIA 335 GR PEQUEÑO ROPA COLOR,Unidad,6,Limpieza,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547336/202_ont8i3.png
+232,LEJIA ROPA COLOR GRANDE,,4.1,100,LEJIA ROPA COLOR GRANDE,Unidad,6,Limpieza,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755785300/311_gmg40p.jpg
+233,LEGIA AZUL GRANDE,,2,100,LEGIA AZUL GRANDE,Unidad,6,Limpieza,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783151/267_bviyxf.jpg
+234,JABON MARSELLA ,2.02,3.2,100,JABON MARSELLA ,Unidad,6,Limpieza,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783148/268_la2bzs.jpg
+235,JABON TROME,1.42,2.5,100,JABON TROME,Unidad,6,Limpieza,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783123/269_h4yipj.jpg
+236,JABON BOLIVAR FLORAL AZUL,2.52,3.2,100,JABON BOLIVAR FLORAL,Unidad,6,Limpieza,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783197/270_iutjmz.jpg
+237,MERMELADA GLORIA 950GR GRANDE,12.1,16,100,MERMELADA GLORIA 950GR,Unidad,2,Abarrotes,
+238,PAPA,1.5,2.5,100,PAPA,Kilo,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783125/271_gsbmvk.jpg
+239,MAIZENA,,8,100,MAIZENA,Kilo,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783159/272_v076ze.jpg
+240,COMIDA PARA GATO MICHICAT,6.22,8,100,COMIDA PARA GATO MICHICAT,Kilo,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783185/273_fznbnh.jpg
+241,COMIDA PARA PERRO YANGO,,7,100,COMIDA PARA PERRO YANGO,Kilo,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783135/274_gqozmh.jpg
+242,ARUBA 3L,5.02,7.5,100,ARUBA 3L,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783140/275_eyztv6.jpg
+243,GALLETA CRACKERS FIELD 250 GR,,6,100,GALLETA CRACKERS FIELD,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783127/276_jdwgzw.jpg
+244,CHICOLAC EN BOLSA 100 ML ,0.7,1,100,CHICOLAC EN BOLSA,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783136/277_vmzqfk.jpg
+245,PASTA DENTAL COLGATE 50 ML TRIPLE ACCION ,3,3.5,100,COLGATE 50 ML TRIPLE ACCION ,Unidad,6,Abarrotes,
+246,PIQUEO SNACK  PEQUEÑO,,1,100,PIQUEO SNACK  PEQUEÑO,Unidad,6,Golosinas,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783131/279_b7u5ul.jpg
+247,PAPAS CON MAYONESA,,1,100,PAPAS CON MAYONESA,Unidad,6,Golosinas,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783128/280_xnivc6.jpg
+248,GASEOSA 350ML KR,0.82,1,100,GASEOSA 350ML KR,Unidad,6,Gaseosas&Refrescos,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783134/281_kemfko.jpg
+249,CHAMPOO HS,,1,100,SHAMPOO HS,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783200/282_czs3qp.jpg
+250,TRIZ,0.4,1,100,TRIZ,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783138/283_p27bho.jpg
+251,ENJUAJE DOWNY,,1.2,100,ENJUAJE DOWNY,Unidad,6,Limpieza,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783167/284_wet81n.jpg
+252,CHAMPOO JHOMSON 25ML,,1.5,100,SHAMPOO JHOMSON 25ML,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783190/285_o67j5g.webp
+253,PRESTOBARBA SCHICK,,2,100,PRESTOBARBA SCHICK,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783184/286_c0xtxm.jpg
+254,CHAMPOO PANTENE 27ML,,1,100,SHAMPOO PANTENE 27ML,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783178/287_o30dwa.jpg
+255,MISTURA,,0.5,100,MISTURA,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783143/288_py1zqa.jpg
+256,HOJAS DE COLOR,,0.2,100,HOJAS DE COLOR,Unidad,6,Libreria,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783147/289_hepw2b.jpg
+257,CUADERNO GRANDE,4,4.5,100,CUADERNO GRANDE,Unidad,6,Libreria,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783141/290_ycbhsw.jpg
+258,PINZA,,1,100,PINZA,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755785184/310_o7g8wu.png
+259,CHAQUEPA TOSTADA,4,5,100,CHAQUEPA TOSTADA,Kilo,6,Abarrotes,
+260,GLORIA BEBIDA TRIANGULO 100ML,0.45,0.8,100,GLORIA BEBIDA TRIANGULO 100ML,Unidad,6,Gaseosas&Refrescos,
+261,MORON,,5,100,MORON,Kilo,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783083/292_dhtbni.jpg
+262,CRECIMIENTO,,3,100,CRECIMIENTO,Kilo,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783171/293_kxptrm.jpg
+263,TOMATE,1.5,3,100,TOMATE,Kilo,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783150/294_rjy0hd.jpg
+264,CEBOLLA,1,2,100,CEBOLLA,Kilo,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783182/295_unr6op.jpg
+265,AJI AMARILLO,,0.5,100,AJI AMARILLO,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783195/296_cacbq8.jpg
+266,ROCOTO,0.34,0.5,100,ROCOTO,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783181/297_eso2bf.jpg
+267,SALCHICHA,1.5,2,100,SALCHICHA,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783195/298_ybvvyl.jpg
+268,ZAPALLO,1.8,3,100,ZAPALLO,Kilo,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783163/299_skzr55.jpg
+269,ZANAHORIA,2.5,3.5,100,ZANAHORIA,Kilo,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783163/300_gq8dzp.jpg
+270,PEPINO,0.6,1,100,PEPINO,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783154/301_vsn4mx.jpg
+271,LIMON,0.15,0.25,100,LIMON,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783084/302_nangcv.jpg
+272,ESPINACA,6,7,100,ESPINACA,Kilo,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783192/303_uosslf.jpg
+273,BROCOLI,2,3.5,100,BROCOLI,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783177/304_lmhjld.jpg
+274,POLLO,8.8,12,100,POLLO,Kilo,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783155/305_oyapwp.jpg
+275,HUEVO,0.44,0.7,100,HUEVO,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783189/306_ufwveq.jpg
+276,DETERGENTE MARSELLA  730 GR,5.72,9,100,DETERGENTE MARSELLA  730 GR,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783116/307_cmkqbn.jpg
+277,RON CARTAVIO 250 ml,8.5,12,100,RON CARTAVIO 250 ml,Unidad,3,Bebidas&Vinos,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783166/308_rjeon5.jpg
+278,GALLETA PICARAS,0.81,1.2,100,GALLETA PICARAS,Unidad,4,Golosinas,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783205/309_nybfyf.jpg
+279,GALLETA RITZ TACO ,1.1,2,100,GALLETA RITZ GRANDE,Unidad,4,Golosinas,https://res.cloudinary.com/dzohy5j7r/image/upload/v1756664461/279_pviazk.jpg
+280,TALLARIN SPAGUETTI NICOLINI,2.093,3,100,TALLARIN SPAGUETTI NICOLINI 500 GR,Unidad,6,Abarrotes,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755547100/29_wm1vb6.png
+281,GALLETA VAINILLA 120 GR,1.36,2,100,GALLETA VAINILLA 120 GR,Unidad,4,Golosinas,https://res.cloudinary.com/dzohy5j7r/image/upload/v1756664633/314_ngk0mn.jpg
+282,GALLETA OREO TACO 108 GR,2.5,3.5,100,GALLETA OREO TACO 108 GR,Unidad,4,Golosinas,https://res.cloudinary.com/dzohy5j7r/image/upload/v1756664759/315_lerjvx.jpg
+283,FRUGO GLORIA 500 ML ,2.1,3,100,FRUGO GLORIA 500 ML ,Unidad,3,Gaseosas&Refrescos,https://res.cloudinary.com/dzohy5j7r/image/upload/v1756666041/316_uoobv2.jpg
+284,JABON BOLIVAR BEBE,2.66,3.2,100,JABON BOLIVAR BEBE,Unidad,6,Limpieza,https://res.cloudinary.com/dzohy5j7r/image/upload/v1755783197/270_iutjmz.jpg
+285,SHAMPOO AMARAS MAGIA ANDINA 10ML,0.863,1,100,SHAMPOO AMARAS 10 ML,Unidad,6,Limpieza,
+286,FIDEO NICOLINI CABELLO DE ANGEL,1.05,1.5,100,FIDEO NICOLINI CABELLO DE ANGEL,Unidad,6,Limpieza,
+287,GALLETA MARGARITA 43GR,0.6667,1,100,GALLETA MARGARITA 43GR,Unidad,6,Golosinas,
+288,GASEOSA COCA COLA 2.5L,8.16,10,100,GASEOSA COCA COLA 2.5L,Unidad,6,Gaseosas&Refrescos,
+289,CERVEZA PILSEN 1L,8.41,10,100,CERVEZA PILSEN 1L,Unidad,6,Bebidas&Vinos,
+290,CAFÉ ALTOMAYO 7 GR,0.8,1,100,CAFÉ ALTOMAYO,Unidad,6,Abarrotes,
+291,AGUA LOA 2.5 L,2.270833333,3.5,100,AGUA LOA 2.5 L,Unidad,3,Gaseosas&Refrescos,
+292,GASEOSA COCA COLA 600ML,2.46,3.5,100,GASEOSA COCA COLA 600ML,Unidad,6,Gaseosas&Refrescos,
+293,LEJIA CLOROX GRANDE 668 GR ,1.6,2.1,100,LEJIA CLOROX GRANDE 668 GR ,Unidad,3,Abarrotes,
+294,GALLETA DORE 230 GR ,4.3,6,100,GALLETA DORE,Unidad,3,Abarrotes,
+295,GALLETA CRACKNEL 140 GR,2.5,3.5,100,GALLETA CRACKNEL,Unidad,3,Abarrotes,
+296,GASEOSA PEPSI 330 ML,0.873333333,1.5,100,GASEOSA PEPSI 330 ML,Unidad,6,Gaseosas&Refrescos,
+297,GASEOSA INCA COLA 600ML,2.64,3.5,100,GASEOSA INCA COLA 600ML,Unidad,6,Gaseosas&Refrescos,
+298,CHICLE TRIDENT 8GR,1.16,2,100,CHICLE TRIDENT 8GR,Unidad,6,Golosinas,
+299,ENJUAGUE BOLIVAR 80 ML,0.785,1.2,100,ENJUAGUE BOLIVAR 80 ML,Unidad,6,Abarrotes,
+300,PONDS 50 GR,12.5,15,100,PONDS 50 GR,Unidad,1,Abarrotes,
+301,SODA TACO ROJO 75GR,1.65,2,100,SODA TACO ROJA 75GR,Unidad,3,Abarrotes,
+302,CHOCO DONUTS,0.758333333,1,100,CHOCO DONUTS,Unidad,4,Abarrotes,
+303,CHIPS FIESTA ,0.758333333,1,100,CHIPS FIESTA ,Unidad,4,Abarrotes,
+304,AGUA CIELO 625 ML,0.692333333,,100,AGUA CIELO 625 ML,Unidad,6,Abarrotes,
+305,AVENA ABUELITA 100GR,1,1.2,100,AVENA ABUELITA 100GR,Unidad,6,Abarrotes,
+306,GALLETA OREO 54GR ,1.183333333,1.5,100,GALLETA OREO 54GR ,Unidad,6,Abarrotes,
+307,HALLS BARRA,1.165,1.5,100,HALLS BARRA,Unidad,6,Abarrotes,
+308,FILETE DE ATUN COMPASS,5.03125,6.5,100,FILETE DE ATUN COMPASS,Unidad,4,Abarrotes,
+309,GRATED DE ATUN COMPASS,3.426,4,100,GRATED DE ATUN COMPASS,Unidad,4,Abarrotes,
+310,CIGARRO LUCKY,1,1.5,100,CIGARRO LUCKY,Unidad,4,Abarrotes,
+311,CIGARRO GOLDEN,0.1,0.5,100,CIGARRO GOLDEN,Unidad,4,Abarrotes,
